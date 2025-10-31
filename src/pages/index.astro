@@ -1,16 +1,26 @@
 ---
-
+import Side from "../components/Side.astro";
+import Footer from "../components/Footer.astro";
+import PeaceTransformer from "../components/PeaceTransformer.tsx";
+import "../styles/global.css";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" type="image/svg+xml" href="/peace.svg" />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content={Astro.generator} />
+        <title>
+            Diccionario de Paz - Cátedra APUN-50 Años - Trabajo 8
+        </title>
+    </head>
+    <body>
+        <Side />
+        <main class="w-screen h-screen">
+            <PeaceTransformer client:load />
+        </main>
+        <Footer />
+
+    </body>
 </html>
